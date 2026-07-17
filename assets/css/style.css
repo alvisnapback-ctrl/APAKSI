@@ -1,0 +1,493 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+    /* ================= WARNA UTAMA APLIKASI ================= */
+    /* Ubah kode Hex di bawah ini (misal #15803d) untuk merubah warna tema aplikasi */
+
+    --primary: #15803d;
+    /* Warna Hijau Utama (Tombol CTA, Hover menu) */
+    --primary-light: #22c55e;
+    /* Hijau Terang (Gradasi, Badge Sukses) */
+    --primary-dark: #166534;
+    /* Hijau Gelap */
+    --secondary: #f59e0b;
+    /* Kuning/Oranye (Peringatan/Rumah Makan) */
+
+    --surface: #ffffff;
+    /* Warna dasar kotak/kartu (Putih) */
+    --background: #f8fafc;
+    /* Warna Latar Belakang Website (Abu-abu sangat muda) */
+
+    --text-main: #1e293b;
+    /* Warna Teks Utama (Hitam keabu-abuan) */
+    --text-muted: #6e737a;
+    /* Warna Teks Redup/Kecil (Abu-abu) */
+
+    --border: #e2e8f0;
+    /* Warna Garis Tepi (Border) tabel/kotak */
+
+    --sidebar-bg: #0f172a;
+    /* Warna Latar Belakang Menu Samping (Biru Dongker Gelap) */
+    --sidebar-hover: rgba(255, 255, 255, 0.1);
+    /* Efek warna saat menu disorot mouse */
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text-main);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow: hidden;
+    height: 100vh;
+}
+
+/* ================= LOGIN PAGE CUSTOMIZATION ================= */
+/* 
+   UBAH PENGATURAN DI BAWAH INI UNTUK MENGGANTI TAMPILAN HALAMAN LOGIN 
+*/
+
+/* 1. BACKGROUND LAYAR KIRI */
+.login-banner {
+    flex: 1;
+    /* Ubah warna background di sini (jika tidak pakai gambar) */
+    background: linear-gradient(135deg, rgba(34, 197, 94, 0.05), rgba(59, 130, 246, 0.05));
+    /* CONTOH PENGGUNAAN GAMBAR BACKGROUND:
+       Hapus "background: linear-gradient..." di atas, dan ganti dengan kode di bawah ini:
+       
+       background: url('../../uploads/img/gambar_background_anda.jpg') center center / cover no-repeat;
+    */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+    text-align: center;
+}
+
+/* 2. UKURAN LOGO */
+.logo-apaksi {
+    /* UBAH ANGKA 500px UNTUK MEMPERBESAR/MEMPERKECIL LOGO */
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    /* Ketebalan bayangan logo */
+    object-fit: contain;
+}
+
+/* 3. TULISAN JUDUL (Sistem Distribusi Ayam Kampung) */
+.login-banner h1 {
+    font-size: 3.5rem;
+    /* Ukuran Teks (contoh: 4rem untuk lebih besar, 2.5rem untuk lebih kecil) */
+    font-weight: 700;
+    /* Ketebalan huruf */
+    color: var(--text-main);
+    /* Warna asli (gelap). Ganti ke '#000000' (hitam) atau '#ffffff' (putih) */
+    margin-bottom: 1rem;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    /* Bayangan tulisan */
+}
+
+/* 4. TULISAN DESKRIPSI BAWAH (Platform terintegrasi...) */
+.login-banner p {
+    font-size: 1.25rem;
+    /* Ukuran Teks (contoh: 1.5rem untuk lebih besar) */
+    color: var(--text-main);
+    /* Warna tulisan */
+    max-width: 500px;
+    /* Lebar maksimal paragraf (agar tulisan tidak terlalu panjang ke kanan) */
+    opacity: 0.9;
+}
+
+/* ============================================================ */
+
+.login-split {
+    display: flex;
+    min-height: 100vh;
+}
+
+.login-form-container {
+    flex: 1;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem;
+    background: var(--surface);
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.05);
+    z-index: 10;
+}
+
+.login-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 3rem;
+    color: var(--primary);
+}
+
+.login-brand i {
+    font-size: 2.5rem;
+}
+
+.login-brand h2 {
+    font-weight: 700;
+    margin: 0;
+    font-size: 1.75rem;
+    color: var(--text-main);
+}
+
+.login-form-container .form-control {
+    padding: 0.8rem 1.2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+    background-color: #f8fafc;
+}
+
+.login-form-container .form-control:focus {
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+    border-color: var(--primary-light);
+}
+
+.btn-primary-custom {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light));
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(21, 128, 61, 0.3);
+}
+
+.btn-primary-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(21, 128, 61, 0.4);
+    color: white;
+}
+
+
+/* ================= SIDEBAR & DASHBOARD ================= */
+.wrapper {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    align-items: stretch;
+}
+
+#sidebar {
+    /* Lebar menu samping, ubah angka 280px jika ingin lebih lebar/sempit */
+    min-width: 280px;
+    max-width: 280px;
+    background: var(--sidebar-bg);
+    /* Mengambil warna dasar dari :root di atas */
+    color: #fff;
+    /* Teks putih */
+    transition: all 0.3s;
+    height: 100vh;
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.05);
+    /* Bayangan pemisah menu dan konten */
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+#sidebar .sidebar-header {
+    padding: 30px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#sidebar .sidebar-header i {
+    font-size: 2rem;
+    color: var(--primary-light);
+}
+
+#sidebar .sidebar-header h4 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: 0.5px;
+}
+
+#sidebar .sidebar-header small {
+    display: block;
+    color: var(--primary-light);
+    font-weight: 500;
+    letter-spacing: 1px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    margin-top: 4px;
+}
+
+#sidebar ul.components {
+    padding: 20px 0;
+}
+
+#sidebar ul li {
+    padding: 4px 15px;
+}
+
+#sidebar ul li a {
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    color: #cbd5e1;
+    /* Slate 300 */
+    text-decoration: none;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+#sidebar ul li a i {
+    width: 30px;
+    font-size: 1.1rem;
+}
+
+#sidebar ul li a:hover {
+    color: #fff;
+    background: var(--sidebar-hover);
+    transform: translateX(5px);
+}
+
+#sidebar ul li.active>a {
+    color: #fff;
+    background: linear-gradient(90deg, var(--primary), var(--primary-light));
+    box-shadow: 0 4px 15px rgba(21, 128, 61, 0.3);
+}
+
+.logout-btn {
+    background: rgba(239, 68, 68, 0.1) !important;
+    color: #ef4444 !important;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    margin-top: 20px;
+}
+
+.logout-btn:hover {
+    background: #ef4444 !important;
+    color: white !important;
+    transform: translateY(-2px) !important;
+}
+
+
+/* ================= CONTENT AREA ================= */
+#content {
+    flex-grow: 1;
+    width: calc(100% - 280px);
+    padding: 0 30px 30px 30px;
+    height: 100vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.navbar-custom {
+    background: var(--surface) !important;
+    border-radius: 0 0 16px 16px;
+    padding: 15px 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    margin-top: 0;
+    margin-bottom: 30px;
+    border: 1px solid var(--border);
+    border-top: none;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.navbar-custom .navbar-brand {
+    font-weight: 600;
+    color: var(--text-main);
+    font-size: 1.2rem;
+}
+
+/* ================= CARDS & STATS ================= */
+/* Kotak statistik angka di dashboard (ex: Rp 45.000.000) */
+.card-stats {
+    background: var(--surface);
+    border: none;
+    border-radius: 20px;
+    /* Tingkat kelengkungan sudut kartu */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    /* Ketebalan bayangan di sekeliling kartu */
+    transition: all 0.3s ease;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+
+.card-stats::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary), var(--primary-light));
+    z-index: 2;
+}
+
+.card-stats:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+}
+
+.card-stats .icon-box {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.icon-box.green {
+    background: rgba(34, 197, 94, 0.1);
+    color: var(--primary-light);
+}
+
+.icon-box.blue {
+    background: rgba(59, 130, 246, 0.1);
+    color: #3b82f6;
+}
+
+.icon-box.red {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+}
+
+.icon-box.amber {
+    background: rgba(245, 158, 11, 0.1);
+    color: #f59e0b;
+}
+
+.stat-title {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    /* Ukuran teks judul statistik (ex: TOTAL PENDAPATAN) */
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+}
+
+.stat-value {
+    color: var(--text-main);
+    font-size: 1.75rem;
+    /* Ukuran angka nominalnya */
+    font-weight: 700;
+    margin: 0;
+}
+
+
+/* ================= TABLES & FORMS ================= */
+/* Desain Kotak Pembungkus Tabel (Frame) */
+.card-table {
+    border: none;
+    border-radius: 20px;
+    /* Tingkat lengkungan sudut tabel */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    background: var(--surface);
+    overflow: hidden;
+}
+
+.card-table .card-header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    padding: 20px 25px;
+}
+
+/* Judul bagian atas tabel */
+.card-table .card-header h5 {
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.table-modern {
+    margin-bottom: 0;
+}
+
+.table-modern thead th {
+    background: #f8fafc;
+    color: var(--text-muted);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    padding: 15px 20px;
+    border-bottom: 2px solid var(--border);
+    white-space: nowrap;
+}
+
+.table-modern tbody td {
+    padding: 15px 20px;
+    vertical-align: middle;
+    color: var(--text-main);
+    border-bottom: 1px solid var(--border);
+    font-size: 0.95rem;
+}
+
+.table-modern tbody tr {
+    transition: all 0.2s ease;
+}
+
+.table-modern tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.badge-custom {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.badge-success {
+    background: rgba(34, 197, 94, 0.1);
+    color: #16a34a;
+}
+
+.badge-warning {
+    background: rgba(245, 158, 11, 0.1);
+    color: #d97706;
+}
+
+.badge-info {
+    background: rgba(59, 130, 246, 0.1);
+    color: #2563eb;
+}
+
+.badge-primary {
+    background: rgba(99, 102, 241, 0.1);
+    color: #4f46e5;
+}
+
+.badge-secondary {
+    background: rgba(100, 116, 139, 0.1);
+    color: #607086;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .login-split {
+        flex-direction: column;
+    }
+
+    .login-banner {
+        padding: 4rem 2rem;
+    }
+
+    .login-form-container {
+        max-width: 100%;
+        padding: 2rem;
+    }
+}
